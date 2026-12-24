@@ -1,0 +1,19 @@
+# Hasil build ROS 2 / PlatformIO
+build/
+install/
+log/
+.pio/
+
+# Rekaman data uji (kelola dengan DVC, bukan Git)
+*.bag
+*.db3
+*.mcap
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Rahasia dan pengaturan lokal
+.env
+.vscode/
